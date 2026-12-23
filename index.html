@@ -3,182 +3,313 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohamed Abdulfattah - Senior Backend Golang Developer</title>
+  <title>Mohamed Abdulfattah | Senior Backend / Golang Developer</title>
+  <meta name="description" content="Mohamed Abdulfattah, Senior Backend / Golang Developer with 5+ years in FinTech, microservices, distributed systems and AWS. Based in Cairo, Egypt." />
+  <meta name="author" content="Mohamed Abdulfattah" />
+  <link rel="canonical" href="https://mohameddenta.github.io/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Mohamed Abdulfattah | Senior Backend / Golang Developer" />
+  <meta property="og:description" content="5+ years building high-performance Golang microservices for FinTech and payment platforms, plus AWS infrastructure and DevOps." />
+  <meta property="og:url" content="https://mohameddenta.github.io/" />
+  <meta name="twitter:card" content="summary" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohamed Abdulfattah",
+    "jobTitle": "Senior Backend / Golang Developer",
+    "url": "https://mohameddenta.github.io/",
+    "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
+    "alumniOf": "Assiut University",
+    "knowsAbout": ["Golang", "Microservices", "Distributed Systems", "gRPC", "FinTech", "AWS", "DevOps"],
+    "sameAs": [
+      "https://www.linkedin.com/in/mohamedabdelfatah",
+      "https://github.com/MohamedDenta"
+    ]
+  }
+  </script>
 
   <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #555;
+      --line: #d6d6d6;
+      --accent: #0b5cad;
+    }
+
+    * { box-sizing: border-box; }
+
     body {
-      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
       background: #ffffff;
-      color: #000000;
-      line-height: 1.5;
-      font-size: 14px;
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 15px;
     }
 
     .container {
-      max-width: 900px;
-      margin: 20px auto;
-      padding: 20px;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
     }
 
+    header { margin-bottom: 8px; }
+
     h1 {
-      font-size: 22px;
-      margin-bottom: 4px;
+      font-size: 28px;
+      margin: 0 0 2px;
     }
+
+    .headline {
+      font-size: 17px;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+
+    .contact {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      font-size: 14px;
+    }
+
+    .contact li { margin: 0; }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover, a:focus { text-decoration: underline; }
 
     h2 {
       font-size: 16px;
-      font-weight: normal;
-      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 28px 0 10px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--line);
     }
 
-    h3 {
-      font-size: 15px;
-      margin-top: 20px;
-      margin-bottom: 6px;
-      border-bottom: 1px solid #ccc;
-      padding-bottom: 2px;
-    }
-
-    p {
-      margin: 6px 0;
-    }
+    p { margin: 6px 0; }
 
     ul {
-      margin: 6px 0 10px 20px;
+      margin: 6px 0 14px;
+      padding-left: 20px;
     }
 
-    li {
-      margin-bottom: 6px;
+    li { margin-bottom: 5px; }
+
+    .skills {
+      list-style: none;
+      padding-left: 0;
     }
 
-    .job-title {
-      font-weight: bold;
+    .skills strong { display: inline-block; min-width: 130px; }
+
+    .job { margin-bottom: 18px; }
+
+    .job-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2px 12px;
+      align-items: baseline;
     }
 
-    .job-meta {
-      font-size: 13px;
-      color: #333;
-      margin-bottom: 4px;
+    .job-title { font-weight: bold; margin: 0; }
+
+    .job-dates {
+      font-size: 14px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .job-company {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 4px;
+    }
+
+    .project-title { font-weight: bold; margin: 12px 0 2px; }
+
+    @media (max-width: 560px) {
+      h1 { font-size: 24px; }
+      .skills strong { display: block; min-width: 0; }
+    }
+
+    @media print {
+      body { font-size: 12px; }
+      .container { padding: 0; max-width: none; }
+      a { color: var(--text); }
+      h2 { margin-top: 16px; }
+      .job { break-inside: avoid; }
     }
   </style>
 </head>
 
 <body>
-  <div class="container">
+  <main class="container">
 
-    <h1>Mohamed Abdulfattah</h1>
-    <h2>Senior Backend / Golang Developer</h2>
+    <header>
+      <h1>Mohamed Abdulfattah</h1>
+      <p class="headline">Senior Backend / Golang Developer</p>
+      <ul class="contact">
+        <li>Cairo, Egypt</li>
+        <li><a href="mailto:mohamed.abdulfattah1441@gmail.com">mohamed.abdulfattah1441@gmail.com</a></li>
+        <li><a href="tel:+201093846484">+20 109 384 6484</a></li>
+        <li><a href="https://www.linkedin.com/in/mohamedabdelfatah" target="_blank" rel="noopener">linkedin.com/in/mohamedabdelfatah</a></li>
+        <li><a href="https://github.com/MohamedDenta" target="_blank" rel="noopener">github.com/MohamedDenta</a></li>
+      </ul>
+    </header>
 
-    <p>
-      Email: mohamed.abdulfattah1441@gmail.com <br />
-      Phone: +20 109 384 6484 <br />
-      LinkedIn: linkedin.com/in/mohamedabdelfatah <br />
-      GitHub: github.com/MohamedDenta
-    </p>
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Senior Backend Engineer with 5+ years of experience designing and building
+        high-performance, scalable distributed systems using Golang.
+        Specialized in fintech and payment platforms, microservices architecture,
+        REST and gRPC APIs, and cloud-native solutions on AWS.
+        Currently a DevOps &amp; Full-Stack Developer at Medad, owning the company’s
+        AWS infrastructure and building product features with Python and React.
+        Proven experience migrating legacy systems, improving latency and reliability,
+        and delivering secure backend services handling high transaction volumes.
+        Strong understanding of concurrency, system design, and production-grade backend engineering.
+      </p>
+    </section>
 
-    <h3>Professional Summary</h3>
-    <p>
-      Senior Backend Engineer with 5+ years of experience designing and building
-      high-performance, scalable distributed systems using Golang.
-      Specialized in fintech and payment platforms, microservices architecture,
-      REST and gRPC APIs, and cloud-native solutions on AWS.
-      Proven experience migrating legacy systems, improving latency and reliability,
-      and delivering secure backend services handling high transaction volumes.
-      Strong understanding of concurrency, system design, and production-grade backend engineering.
-    </p>
+    <section>
+      <h2>Core Skills</h2>
+      <ul class="skills">
+        <li><strong>Languages:</strong> Golang, Python</li>
+        <li><strong>Backend:</strong> Microservices Architecture, Distributed Systems, REST APIs, gRPC, Concurrency (Goroutines &amp; Channels), Clean Architecture</li>
+        <li><strong>Data:</strong> PostgreSQL, MySQL, MongoDB, Redis, LevelDB</li>
+        <li><strong>DevOps &amp; Cloud:</strong> AWS, Docker, Kubernetes (basic), CI/CD Pipelines, Linux, Nginx, ELK Stack, Observability, High Availability Systems</li>
+        <li><strong>Frontend:</strong> React, Full-Stack Development</li>
+        <li><strong>Practices:</strong> System Design, FinTech Systems, Blockchain, Unit &amp; Integration Testing, Algorithms &amp; Data Structures</li>
+      </ul>
+    </section>
 
-    <h3>Core Skills</h3>
-    <p>
-      Golang, Backend Development, Microservices Architecture, Distributed Systems,
-      REST APIs, gRPC, Concurrency (Goroutines & Channels), Clean Architecture,
-      PostgreSQL, MySQL, MongoDB, Redis, LevelDB,
-      Docker, Kubernetes (basic), AWS, CI/CD Pipelines,
-      Linux, Nginx, ELK Stack, Observability,
-      High Availability Systems, System Design,
-      FinTech Systems, Blockchain,
-      Unit Testing, Integration Testing,
-      Algorithms and Data Structures
-    </p>
+    <section>
+      <h2>Professional Experience</h2>
 
-    <h3>Professional Experience</h3>
+      <div class="job">
+        <div class="job-head">
+          <p class="job-title">DevOps &amp; Full-Stack Developer</p>
+          <span class="job-dates">Jul 2026 – Present</span>
+        </div>
+        <p class="job-company">Medad</p>
+        <ul>
+          <li>Own and maintain the company’s AWS infrastructure for a multi-tenant ERP platform: ECS Fargate, ECR, ALB, ElastiCache Redis, Secrets Manager, S3, CloudWatch, SNS, IAM and VPC, serving thousands of customers.</li>
+          <li>Built the staging and production environments on ECS Fargate, running the React frontend, Flask backend and FastAPI public API as containerized services with CPU-based auto-scaling.</li>
+          <li>Automated CI/CD with Bitbucket Pipelines: build-only for feature branches, automatic deploys to staging, and production image builds pushed to ECR.</li>
+          <li>Set up production monitoring with CloudWatch alarms and SNS alerts, and moved infrastructure changes to Terraform.</li>
+        </ul>
+      </div>
 
-    <p class="job-title">Senior Backend Developer</p>
-    <p class="job-meta">Affinity | 2025 – Present</p>
-    <ul>
-      <li>Designed and developed scalable Golang microservices supporting core business APIs.</li>
-      <li>Implemented gRPC services to optimize inter-service communication and reduce latency.</li>
-      <li>Improved service reliability, error handling, and production stability.</li>
-      <li>Collaborated with frontend teams to deliver complete end-to-end features.</li>
-    </ul>
+      <div class="job">
+        <div class="job-head">
+          <p class="job-title">Senior Backend Developer</p>
+          <span class="job-dates">2025 – Jun 2026</span>
+        </div>
+        <p class="job-company">Affinity</p>
+        <ul>
+          <li>Designed and developed scalable Golang microservices supporting core business APIs.</li>
+          <li>Implemented gRPC services to optimize inter-service communication and reduce latency.</li>
+          <li>Improved service reliability, error handling, and production stability.</li>
+          <li>Collaborated with frontend teams to deliver complete end-to-end features.</li>
+        </ul>
+      </div>
 
-    <p class="job-title">Senior Backend Developer (FinTech)</p>
-    <p class="job-meta">EBE | 2021 – 2024</p>
-    <ul>
-      <li>Migrated legacy PHP systems to Golang, improving performance and maintainability.</li>
-      <li>Led the design and development of high-availability Golang microservices.</li>
-      <li>Built and maintained RESTful and gRPC APIs for core backend services.</li>
-      <li>Designed scalable database architectures and improved system reliability.</li>
-      <li>Integrated ELK Stack for centralized logging and monitoring.</li>
-      <li>Reviewed backend code, wrote unit and integration tests, and mentored junior developers.</li>
-    </ul>
+      <div class="job">
+        <div class="job-head">
+          <p class="job-title">Senior Backend Developer (FinTech)</p>
+          <span class="job-dates">2021 – 2024</span>
+        </div>
+        <p class="job-company">EBE</p>
+        <ul>
+          <li>Migrated legacy PHP systems to Golang, improving performance and maintainability.</li>
+          <li>Led the design and development of high-availability Golang microservices.</li>
+          <li>Built and maintained RESTful and gRPC APIs for core backend services.</li>
+          <li>Designed scalable database architectures and improved system reliability.</li>
+          <li>Integrated ELK Stack for centralized logging and monitoring.</li>
+          <li>Reviewed backend code, wrote unit and integration tests, and mentored junior developers.</li>
+        </ul>
+      </div>
 
-    <p class="job-title">Blockchain Developer</p>
-    <p class="job-meta">Virtual Lap | 2020 – 2021</p>
-    <ul>
-      <li>Developed decentralized applications integrated with Solidity and Python services.</li>
-      <li>Deployed and managed blockchain nodes on AWS with a focus on security and reliability.</li>
-      <li>Built APIs to interact with blockchain networks and cryptocurrency data providers.</li>
-    </ul>
+      <div class="job">
+        <div class="job-head">
+          <p class="job-title">Blockchain Developer</p>
+          <span class="job-dates">2020 – 2021</span>
+        </div>
+        <p class="job-company">Virtual Lap</p>
+        <ul>
+          <li>Developed decentralized applications integrated with Solidity and Python services.</li>
+          <li>Deployed and managed blockchain nodes on AWS with a focus on security and reliability.</li>
+          <li>Built APIs to interact with blockchain networks and cryptocurrency data providers.</li>
+        </ul>
+      </div>
 
-    <p class="job-title">Golang Developer</p>
-    <p class="job-meta">Inovatian | 2019 – 2020</p>
-    <ul>
-      <li>Built RESTful APIs and optimized databases for high-volume transaction systems.</li>
-      <li>Implemented blockchain-based authentication mechanisms.</li>
-      <li>Developed distributed file storage solutions using Golang and LevelDB.</li>
-    </ul>
+      <div class="job">
+        <div class="job-head">
+          <p class="job-title">Golang Developer</p>
+          <span class="job-dates">2019 – 2020</span>
+        </div>
+        <p class="job-company">Inovatian</p>
+        <ul>
+          <li>Built RESTful APIs and optimized databases for high-volume transaction systems.</li>
+          <li>Implemented blockchain-based authentication mechanisms.</li>
+          <li>Developed distributed file storage solutions using Golang and LevelDB.</li>
+        </ul>
+      </div>
+    </section>
 
-    <h3>Key Projects</h3>
+    <section>
+      <h2>Key Projects</h2>
 
-    <p><strong>N-Genius Payment Platform (FinTech)</strong></p>
-    <ul>
-      <li>Designed and maintained high-throughput Golang microservices for payment processing.</li>
-      <li>Integrated multiple payment gateways using REST and gRPC.</li>
-      <li>Optimized system scalability, fault tolerance, and transaction reliability.</li>
-      <li>Worked with MySQL and MongoDB to support transactional workloads.</li>
-    </ul>
+      <p class="project-title">N-Genius Payment Platform (FinTech)</p>
+      <ul>
+        <li>Designed and maintained high-throughput Golang microservices for payment processing.</li>
+        <li>Integrated multiple payment gateways using REST and gRPC.</li>
+        <li>Optimized system scalability, fault tolerance, and transaction reliability.</li>
+        <li>Worked with MySQL and MongoDB to support transactional workloads.</li>
+      </ul>
 
-    <p><strong>Wakty – Bill Payment System (FinTech)</strong></p>
-    <ul>
-      <li>Designed and developed a high-availability bill payment platform.</li>
-      <li>Built scalable Golang microservices exposing REST and gRPC APIs.</li>
-      <li>Implemented centralized logging and monitoring using the ELK Stack.</li>
-      <li>Ensured consistent and reliable financial transactions under high load.</li>
-    </ul>
+      <p class="project-title">Wakty – Bill Payment System (FinTech)</p>
+      <ul>
+        <li>Designed and developed a high-availability bill payment platform.</li>
+        <li>Built scalable Golang microservices exposing REST and gRPC APIs.</li>
+        <li>Implemented centralized logging and monitoring using the ELK Stack.</li>
+        <li>Ensured consistent and reliable financial transactions under high load.</li>
+      </ul>
 
-    <p><strong>TMS Script Automation Tool</strong></p>
-    <ul>
-      <li>Developed an internal automation tool using Golang.</li>
-      <li>Reduced manual operational effort and minimized configuration errors.</li>
-      <li>Improved operational efficiency across multiple environments.</li>
-    </ul>
+      <p class="project-title">TMS Script Automation Tool</p>
+      <ul>
+        <li>Developed an internal automation tool using Golang.</li>
+        <li>Reduced manual operational effort and minimized configuration errors.</li>
+        <li>Improved operational efficiency across multiple environments.</li>
+      </ul>
 
-    <p><strong>INO Storage – Decentralized Storage System</strong></p>
-    <ul>
-      <li>Built a decentralized file storage system using Golang and LevelDB.</li>
-      <li>Implemented secure distributed file management with fault tolerance.</li>
-      <li>Designed APIs for distributed file storage and retrieval.</li>
-    </ul>
+      <p class="project-title">INO Storage – Decentralized Storage System</p>
+      <ul>
+        <li>Built a decentralized file storage system using Golang and LevelDB.</li>
+        <li>Implemented secure distributed file management with fault tolerance.</li>
+        <li>Designed APIs for distributed file storage and retrieval.</li>
+      </ul>
+    </section>
 
-    <h3>Education</h3>
-    <p>
-      B.Sc. in Computer and Information Science <br />
-      Assiut University, Egypt — 2018
-    </p>
+    <section>
+      <h2>Education</h2>
+      <p>B.Sc. in Computer and Information Science, Assiut University, Egypt (2018)</p>
+    </section>
 
-    <h3>Languages</h3>
-    <p>English: Professional working proficiency (actively improving)</p>
+    <section>
+      <h2>Languages</h2>
+      <p>English: Professional working proficiency (actively improving)</p>
+    </section>
 
-  </div>
+  </main>
 </body>
 </html>
