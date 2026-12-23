@@ -135,8 +135,27 @@
 
     .project-title { font-weight: bold; margin: 12px 0 2px; }
 
+    header { position: relative; }
+
+    .pdf-button {
+      position: absolute;
+      top: 0;
+      right: 0;
+      padding: 8px 14px;
+      font: inherit;
+      font-size: 14px;
+      color: #fff;
+      background: var(--accent);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .pdf-button:hover, .pdf-button:focus { background: #084a8c; }
+
     @media (max-width: 560px) {
       h1 { font-size: 24px; }
+      .pdf-button { position: static; margin-bottom: 12px; }
       .skills strong { display: block; min-width: 0; }
     }
 
@@ -146,6 +165,7 @@
       a { color: var(--text); }
       h2 { margin-top: 16px; }
       .job { break-inside: avoid; }
+      .pdf-button { display: none; }
     }
   </style>
 </head>
@@ -154,6 +174,7 @@
   <main class="container">
 
     <header>
+      <button type="button" class="pdf-button" onclick="window.print()" title="Opens the print dialog. Choose &quot;Save as PDF&quot; as the destination.">Download PDF</button>
       <h1>Mohamed Abdulfattah</h1>
       <p class="headline">Senior Backend / Golang Developer</p>
       <ul class="contact">
